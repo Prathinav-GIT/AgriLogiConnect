@@ -18,14 +18,14 @@ export default function Navbar({ transparent = false }) {
 
   return (
     <nav className={`sticky top-0 z-50 ${bgClass} transition-all duration-300`}>
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+      <div className="w-full px-6 lg:px-10">
         <div className="flex items-center justify-between h-16">
-          <Link to="/" className="flex items-center gap-3">
+          <Link to="/" className="flex items-center gap-3 mr-auto">
             <img src="/logo.png" alt="AgriLogiConnect" className="w-9 h-9 rounded-lg shadow-sm" />
             <span className="font-extrabold text-xs tracking-[2.5px] text-slate-900">AGRILOGICONNECT</span>
           </Link>
 
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-8 ml-auto">
             {links.map(link => (
               <a
                 key={link.label}

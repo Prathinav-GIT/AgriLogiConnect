@@ -110,12 +110,12 @@ export default function Dashboard() {
       {/* Header */}
       <header className="sticky top-0 z-40 bg-white border-b border-slate-100">
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 mr-auto">
             <img src="/logo.png" alt="Logo" className="w-8 h-8 rounded-lg shadow-sm" />
             <span className="font-extrabold text-xs tracking-[2.5px] text-slate-900 hidden sm:block">AGRILOGICONNECT</span>
           </div>
-          <h1 className="text-lg font-bold text-slate-900 hidden md:block">Dashboard</h1>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-4 ml-auto">
+            <h1 className="text-lg font-bold text-slate-900 hidden md:block">Dashboard</h1>
             <span className="badge bg-emerald-50 text-emerald-700 text-xs">{roleName}</span>
             <button onClick={handleLogout} className="flex items-center gap-1.5 text-sm text-slate-500 hover:text-red-600 transition-colors font-medium">
               <LogOut className="w-4 h-4" /> Logout

@@ -6,6 +6,7 @@ import {
 } from 'lucide-react'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
+import HeroSection from '../components/hero/HeroSection'
 
 const roles = [
   {
@@ -52,52 +53,8 @@ export default function Landing() {
     <div className="min-h-screen">
       <Navbar />
 
-      {/* Hero */}
-      <section className="relative min-h-[92vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-emerald-950 via-emerald-900 to-slate-900">
-        <div
-          className="absolute inset-0 opacity-15 bg-cover bg-center"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80')" }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-emerald-950/80" />
-
-        <div className="relative z-10 text-center px-6 max-w-3xl mx-auto py-20">
-          <p className="text-emerald-400/70 text-[11px] font-semibold tracking-[0.35em] uppercase mb-5 animate-fade-in">
-            AI-Powered Agro Logistics Optimization
-          </p>
-          <h1 className="text-5xl sm:text-6xl md:text-7xl font-black text-white tracking-tight leading-[1.05] mb-6 animate-slide-up">
-            Agri<span className="text-emerald-400">Logi</span>Connect
-          </h1>
-          <p className="text-base sm:text-lg text-white/60 leading-relaxed max-w-xl mx-auto mb-10 animate-slide-up">
-            Connecting farmers, transporters, and buyers to move crops efficiently.
-            Eliminates middlemen, optimizes logistics, and maximizes profits for everyone.
-          </p>
-
-          <p className="text-white/30 text-[10px] font-semibold tracking-[0.3em] uppercase mb-4">
-            Choose your role to get started
-          </p>
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
-            {roles.map(role => (
-              <button
-                key={role.key}
-                onClick={() => navigate(`/role/${role.key}`)}
-                className="group flex items-center gap-2.5 px-6 py-3 rounded-xl
-                  border border-white/15 text-white/80 bg-white/5 backdrop-blur-sm
-                  hover:bg-white hover:text-emerald-700 hover:border-white
-                  transition-all duration-300 hover:shadow-xl hover:-translate-y-0.5
-                  font-semibold text-sm"
-              >
-                <role.icon className="w-4 h-4" />
-                {role.title}
-              </button>
-            ))}
-          </div>
-
-          <a href="#about" className="inline-flex items-center gap-2 text-white/30 text-[11px] font-semibold tracking-[0.2em] uppercase hover:text-white/60 transition-colors">
-            Explore More
-            <ChevronDown className="w-4 h-4 animate-bounce" />
-          </a>
-        </div>
-      </section>
+      {/* 3D Hero */}
+      <HeroSection />
 
       {/* About */}
       <section id="about" className="py-24 lg:py-32 px-6 bg-white">
